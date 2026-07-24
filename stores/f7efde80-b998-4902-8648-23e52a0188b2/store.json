@@ -1,0 +1,36 @@
+{
+  "type" : "ssh",
+  "gateway" : null,
+  "useGatewayWithProxyJump" : false,
+  "host" : "we48dr.ftp.infomaniak.com",
+  "port" : 22,
+  "identity" : {
+    "type" : "inPlace",
+    "identityStore" : {
+      "type" : "localIdentity",
+      "username" : "we48dr_pomme",
+      "password" : {
+        "secret" : {
+          "type" : "vault",
+          "encryptedValue" : "a7t08ki6SXJ42-lhBazufNZqOZGI60GPgQgTcKvdNpipUJzg3BN-yJiYQMjUoQ1udw=="
+        },
+        "encryptedToken" : {
+          "token" : "lfkfAbh-e_iaIr_2eBPLnCYgJ3t7Dxu0-FqbEf1mRkR1"
+        }
+      },
+      "sshIdentity" : {
+        "secret" : {
+          "type" : "vault",
+          "encryptedValue" : "qQpfv5xP26JraJO2LqQ27ILWT6Y2MJCpl_rboXhr5mYP4_G2eUfrYRb74KJdjVf7OhxEWksZ-y5j_IfkU2V0tn5bFBjr5FurxnwBaXvo56T6O4lberATsosHJEL0UIqvLMd6GbO4nL5p6mIZzJpFQP-TdpO_WaWRRhjF2eIeaH-goZMGPHmyZ3fGlgR_x7skCgae9Rkk-azAy_qGhVopYZb63dC6dd4f1Z56wIm83L8WWx6-AhOmLY75hSynLsfrx7LPFIcfMnPFKPznpj2zz4Q64Ba8U4A5EVkh9v8PSmx_4P4BBCjDaG13CE5yXeW3gXKl-4_IOmIwrQ=="
+        },
+        "encryptedToken" : {
+          "token" : "lfkfAbh-e_iaIr_2eBPLnCYgJ3t7Dxu0-FqbEf1mRkR1"
+        }
+      }
+    }
+  },
+  "dontInteractWithSystem" : false,
+  "forwardX11" : false,
+  "disableShellInitTimeout" : false,
+  "additionalOptions" : null
+}
