@@ -158,6 +158,7 @@ You can sync with this repository in all XPipe application instances the same wa
 - [**La Peruanita - Hostinger**](stores/391e4bac-7864-4713-8ab0-0a1b638c81db)
   - [**Shell environments**](stores/42461ae0-0a6a-4b81-95fb-ed7c5ad0ec9a)
     - [**bash**](stores/ed37ae0e-66ba-4c0c-86b0-5545c8db938f)
+    - [**sh**](stores/19b7df85-0275-46b4-b00d-42f8c3d318ff)
 - [**LadyD - IBE - CMTE**](stores/50e9b906-6345-4b8c-9fbe-d1d260c9b4f2)
   - [**Shell Environments**](stores/2673268f-7226-3dfa-8361-5c7604973ca9)
     - [**bash**](stores/2ed8bd35-5a8b-4b7e-a401-9bbf34dcc739)
