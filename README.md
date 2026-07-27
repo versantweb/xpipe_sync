@@ -155,6 +155,7 @@ You can sync with this repository in all XPipe application instances the same wa
     - [**dash**](stores/a0eddfaf-3e5a-4677-bc39-c4ec744527c8)
     - [**root**](stores/a0f8515e-49fd-4c30-ab86-dcf51983b1a3)
     - [**sh**](stores/0caaef57-2d5e-491e-853a-01fa9b782475)
+- [**La Peruanita - Hostinger**](stores/391e4bac-7864-4713-8ab0-0a1b638c81db)
 - [**LadyD - IBE - CMTE**](stores/50e9b906-6345-4b8c-9fbe-d1d260c9b4f2)
   - [**Shell Environments**](stores/2673268f-7226-3dfa-8361-5c7604973ca9)
     - [**bash**](stores/2ed8bd35-5a8b-4b7e-a401-9bbf34dcc739)
