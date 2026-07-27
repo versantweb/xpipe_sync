@@ -1,0 +1,10 @@
+{
+  "type" : "shellEnvironment",
+  "commands" : null,
+  "host" : "391e4bac-7864-4713-8ab0-0a1b638c81db",
+  "shell" : "sh",
+  "elevated" : false,
+  "user" : null,
+  "scripts" : null,
+  "defaultEnvironment" : null
+}
