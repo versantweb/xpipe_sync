@@ -1,0 +1,12 @@
+{
+  "uuid" : "75c57cde-c139-4cc2-b0c7-2c5bf2e0b58d",
+  "name" : "Platex",
+  "categoryUuid" : "97458c07-75c0-4f9d-a06e-92d8cdf67c40",
+  "breakOutCategoryUuid" : null,
+  "color" : null,
+  "icon" : null,
+  "freeze" : false,
+  "pinToTop" : false,
+  "orderIndex" : 0,
+  "tags" : [ ]
+}
