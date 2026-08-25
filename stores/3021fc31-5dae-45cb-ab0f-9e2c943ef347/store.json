@@ -1,0 +1,36 @@
+{
+  "type" : "ssh",
+  "gateway" : null,
+  "useGatewayWithProxyJump" : false,
+  "host" : "np131z.ftp.infomaniak.com",
+  "port" : 22,
+  "identity" : {
+    "type" : "inPlace",
+    "identityStore" : {
+      "type" : "localIdentity",
+      "username" : "np131z_pharma",
+      "password" : {
+        "secret" : {
+          "type" : "vault",
+          "encryptedValue" : "CmSXQAvaFz_tCaTDwW6fCEx25h8I_tThDVtwlb1DXDzMoDZ15w7VP7DpLaZjCNePOw=="
+        },
+        "encryptedToken" : {
+          "token" : "uxzCbww62ny4V-V8FxeJsz3OpEdsDWnL3VIAHmLQkDsW"
+        }
+      },
+      "sshIdentity" : {
+        "secret" : {
+          "type" : "vault",
+          "encryptedValue" : "V78HXyh-YL58PyGpwVYFskEBn6eEV-PYiLYL1Sj8xHhDbLiUCYoM3nh_ZaqMcsR6IruxCNiCb_Qehc0b6GEqiJWb6aQ0V7118eyy39QwUZRth-ZzNWvren_qnEfMuXZ0p_l6oXhrlbyOPFekf2DEnHcIIw2wfEnQpwTaTZHgJrwqPfRtnvOQravccMlLss1LIj6bB2m-PKgZ_OojVY8UG9MrKjCjNDz-OIyXkp_yxLay5HGlOJdr3xuE4MeEUR28HWFxQr85QEqQLZNo0CZAB7RlLdIk_QkzAjIe4L2vof6ERPhlkkUzJ7y565vyB2VGN2tUzmLfNlCbQA=="
+        },
+        "encryptedToken" : {
+          "token" : "uxzCbww62ny4V-V8FxeJsz3OpEdsDWnL3VIAHmLQkDsW"
+        }
+      }
+    }
+  },
+  "dontInteractWithSystem" : false,
+  "forwardX11" : false,
+  "disableShellInitTimeout" : false,
+  "additionalOptions" : null
+}
