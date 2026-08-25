@@ -189,6 +189,7 @@ You can sync with this repository in all XPipe application instances the same wa
     - [**dash**](stores/a1224376-24eb-4d40-808a-a484caea8985)
     - [**root**](stores/859657e1-b364-4427-99bb-665418f26736)
     - [**sh**](stores/f8592910-bbd7-498e-ad01-3c6e3455a4c3)
+- [**Pharmacie La Sarraz**](stores/3021fc31-5dae-45cb-ab0f-9e2c943ef347)
 - [**Platex**](stores/75c57cde-c139-4cc2-b0c7-2c5bf2e0b58d)
   - [**Shell environments**](stores/e6ed0efb-b7ee-4373-af64-faba75c892f0)
     - [**bash**](stores/380cd106-b20b-4d61-bf2b-e5660bbc7cbd)
