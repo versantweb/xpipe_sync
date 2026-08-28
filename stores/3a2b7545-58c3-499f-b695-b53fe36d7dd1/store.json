@@ -12,24 +12,25 @@
       "password" : {
         "secret" : {
           "type" : "vault",
-          "encryptedValue" : "UglOA5tSzR_qgiuF8pDz1WwmN8rOjgIHfa1G1qw7ZWeMRfiMst_qhmTscwL-xQnzsqOIjPW7nO3nrvAjHGGj7TGInqKZosHRUnaCqQbZWwQlLAT4zDifn4ul3s1ox_XhcBdzumwDxdvxRT1XsbqvtgtabQLprMMGwXd1IX6zuuHf3c5WIOhy2uWwRJ1xR0VMpdow8rzK2YzYLXWfcBeMUxeKcWVbyOP6jS4-9tDfjKefRKPBKOLmm77wfw=="
+          "encryptedValue" : "htxH2I9BBWcNosWT8v-8HQYF1K1hYJmQWCh_w5Ct9ktMUoekaFv2cTVETbOmT8F7sUS3kml0tPIk6iZuwTVi4rRtlknU_72HaZHFig1HzKUqGzlsVs1hAT-33A3JaG94Pso-9SO39EXzdn7px3DA3k8p9m1Zy8VUHovihifuWta6yELDUAyPyDUKsE65DUhBszaeFgsWEUmRYjdvlRJwPpY1qGCX6e6u-MvLmnBZaEwf"
         },
         "encryptedToken" : {
-          "token" : "rDiwCwwh0hMt9Z5hOEpz_cPo7sTPB240hqe-6976CDZM"
+          "token" : "cHMKOlTiP3GhvtrevGmnmGRcHWlmJN6TpNSY9OTNGPVM"
         }
       },
       "sshIdentity" : {
         "secret" : {
           "type" : "vault",
-          "encryptedValue" : "txS8vzB8IiNALEXjGGQkYXZ4_gT3bg0oEbZNKfLKSutkd9naJR2vxQsGJKVYMAH9VvWX"
+          "encryptedValue" : "WeB7p-HWk-0zIOhSx0PMXQ93Px9Y0hcKDG3BRtYq37bc7JHMQIP_uTtebn-GCy8SAQ=="
         },
         "encryptedToken" : {
-          "token" : "rDiwCwwh0hMt9Z5hOEpz_cPo7sTPB240hqe-6976CDZM"
+          "token" : "cHMKOlTiP3GhvtrevGmnmGRcHWlmJN6TpNSY9OTNGPVM"
         }
       }
     }
   },
   "dontInteractWithSystem" : false,
   "forwardX11" : false,
+  "disableShellInitTimeout" : false,
   "additionalOptions" : null
 }
