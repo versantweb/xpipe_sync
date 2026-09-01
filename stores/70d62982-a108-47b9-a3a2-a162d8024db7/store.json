@@ -1,6 +1,6 @@
 {
   "type" : "ssh",
-  "proxy" : "f0ec68aa-63f5-405c-b178-9a4454556d6b",
+  "gateway" : "f0ec68aa-63f5-405c-b178-9a4454556d6b",
   "useGatewayWithProxyJump" : false,
   "host" : "p85evl.ftp.infomaniak.com",
   "port" : 22,
@@ -12,24 +12,25 @@
       "password" : {
         "secret" : {
           "type" : "vault",
-          "encryptedValue" : "FT1ciV8QElqgjerQyFJELJLLx0-v_xX_CSE9vs9b9ipUgE307eJUmj8RJ7VLmchTVZzn"
+          "encryptedValue" : "acwhiSiR0nYn9GK9_iGum5juBUwD4TOZDgbjeI8Q1Bxmv7RrcmNyK1WCr67TceW_nw=="
         },
         "encryptedToken" : {
-          "token" : "8z-KXfJWo5KVAKaoDYp8GI18j-gtEr8BQTdWNTtPefUF"
+          "token" : "cHMKOlTiP3GhvtrevGmnmGRcHWlmJN6TpNSY9OTNGPVM"
         }
       },
       "sshIdentity" : {
         "secret" : {
           "type" : "vault",
-          "encryptedValue" : "wLB3s91UrEuiABnCkDJ_IXOdtYn9qrY1Z5eH3G6PgeWPb8KrCE86WdENnw1Kxs8Xl2IAFP3vvhM6G0F6DejSLL6hC09OnIg7mLHOs3IrrA3zFh6Q_ozBeM5ziebix0NBm_2USxDFeYC30T23IEftMD_aNruqI2SPIe-8EhAx7slbQg_QPN0cHi0kdbTnqdIQ51lOWi0fA4Z-32gaLMozV98iibOk"
+          "encryptedValue" : "nakBwYe7vW5pEWcrEYZ9QleAOrVRKYjFnGTZjqxLDPrSI8v3Su3yUctN2ROaBb0UwJkaWeEV9rQvVvTxnVSkSF2DFLEus3bjJ5aWEDZsdQMzof8M8i38PlsTTm98piwaG9f0FCyXffIRIXzfune5cDW8N-AMVXolz3aMrhpOPErlcXKvPNsTUrAi7xXA7KouIhMtIiNqBMLNB2ca28k="
         },
         "encryptedToken" : {
-          "token" : "8z-KXfJWo5KVAKaoDYp8GI18j-gtEr8BQTdWNTtPefUF"
+          "token" : "cHMKOlTiP3GhvtrevGmnmGRcHWlmJN6TpNSY9OTNGPVM"
         }
       }
     }
   },
   "dontInteractWithSystem" : false,
   "forwardX11" : false,
+  "disableShellInitTimeout" : false,
   "additionalOptions" : null
 }
