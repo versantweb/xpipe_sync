@@ -2,9 +2,12 @@
   "uuid" : "4a3b5f28-7364-492d-9038-bd171ba03e0c",
   "name" : "sudo",
   "categoryUuid" : "97458c07-75c0-4f9d-a06e-92d8cdf67c40",
+  "breakOutCategoryUuid" : null,
   "color" : null,
   "icon" : null,
-  "configuration" : {
-    "deletable" : true
-  }
+  "template" : false,
+  "pinToTop" : false,
+  "orderIndex" : 139,
+  "created" : "2026-09-08T08:33:27.173618Z",
+  "tags" : [ ]
 }
