@@ -1,8 +1,7 @@
 {
   "type" : "ssh",
-  "proxy" : {
-    "storeId" : "f0ec68aa-63f5-405c-b178-9a4454556d6b"
-  },
+  "gateway" : "f0ec68aa-63f5-405c-b178-9a4454556d6b",
+  "useGatewayWithProxyJump" : null,
   "host" : "web25.swisscenter.com",
   "port" : 22,
   "identity" : {
@@ -11,26 +10,27 @@
       "type" : "localIdentity",
       "username" : "savimecc",
       "password" : {
-        "encryptedToken" : {
-          "token" : "p7tvWV1oqaYdmivf4rQ+Dd07asaPYDayR9i9g7bUKJBn"
-        },
-        "secret" : {
-          "type" : "vault",
-          "encryptedValue" : "hf2CM0gnmO1Yi1dha2Qpacg7KDuod0721R+hGnhWeL+A1u8f8zEJqEzLVZMQ266pHuw7"
-        }
+        "secrets" : [ {
+          "name" : "vault",
+          "principal" : "be815152-05d2-4094-84d3-f0eea9200d5f",
+          "iteration" : 1,
+          "secret" : "r44TSSdcE4bem7OVXRBwNa7PkBLWkpJSwxzsz7Two4xIuFHyo-C3SJfUtMaXI4-Fow==",
+          "token" : "Vyh2N7gNJDqK5HTOT-G4uYCaXLtVJn0oUDTVpj0I4-w12lTwluIOWqe_veyg9qxA5YoI2I1j-HpiWtMDyqoxXQ=="
+        } ]
       },
       "sshIdentity" : {
-        "encryptedToken" : {
-          "token" : "p7tvWV1oqaYdmivf4rQ+Dd07asaPYDayR9i9g7bUKJBn"
-        },
-        "secret" : {
-          "type" : "vault",
-          "encryptedValue" : "nF6rpKT0xzHSyd8fY0DpPAEt49hwUPkxz+PWZFZGsJhxkq0JaaCUnC4wk4a-s+tpFZvSMlNE1R-dvR3ZJX-1vPX-CeuJV+yp8-iGsqRvjBrmOBmLJ7qF5SC95tvTjFn7ccNr5DTWLV7QIRtuBH+CsGjKqPqtkCkzw-KNrbB0pxKb0VTCVRsAV0mfUP-4"
-        }
+        "secrets" : [ {
+          "name" : "vault",
+          "principal" : "be815152-05d2-4094-84d3-f0eea9200d5f",
+          "iteration" : 1,
+          "secret" : "xmgvWubEY8Rgqrta6Xflh6r9IL8renJJJsNPbXGC8H8bUHYT-nB3OdQPr1Gq4qXHHqJTn0jwq-DkaMr4b33mUsiZlx1Ddgok9drqbhvtqHSNr3GYklIwnlxoW405vIECUBT1fDr0TAEiVFHCvzvF3Ukx5fp644s3CiJtZUIm3dVggsuJH-5gI2oXBhm4bENGBjcal0JqJj9a0W2m7A==",
+          "token" : "Vyh2N7gNJDqK5HTOT-G4uYCaXLtVJn0oUDTVpj0I4-w12lTwluIOWqe_veyg9qxA5YoI2I1j-HpiWtMDyqoxXQ=="
+        } ]
       }
     }
   },
   "dontInteractWithSystem" : false,
   "forwardX11" : false,
+  "disableShellInitTimeout" : null,
   "additionalOptions" : null
 }
