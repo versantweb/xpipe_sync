@@ -1,0 +1,36 @@
+{
+  "type" : "ssh",
+  "additionalOptions" : null,
+  "disableShellInitTimeout" : false,
+  "dontInteractWithSystem" : false,
+  "forwardX11" : false,
+  "gateway" : null,
+  "host" : "187.127.90.203",
+  "identity" : {
+    "type" : "inPlace",
+    "identityStore" : {
+      "type" : "localIdentity",
+      "password" : {
+        "secrets" : [ {
+          "name" : "vault",
+          "principal" : "be815152-05d2-4094-84d3-f0eea9200d5f",
+          "iteration" : 1,
+          "secret" : "kq9jVfjTymWtgFjkRJx_py4x7M67lL3JkP7uifdsPqXEO-V71jFkc0EnS2dP-Zpqvklw",
+          "token" : "Owfx5zEAPz5VcDJhFr1CJdQ0tm_tYe2GstNjXgrpsBqpkyi96pMDjZWHAC78X0Kov89_xyE7dDxoEa3rQkhBrA=="
+        } ]
+      },
+      "sshIdentity" : {
+        "secrets" : [ {
+          "name" : "vault",
+          "principal" : "be815152-05d2-4094-84d3-f0eea9200d5f",
+          "iteration" : 1,
+          "secret" : "P2PDs4lMUOOeJkFf-5pF0_kcnoc9Es2OIhRXnJxk-QF38LNJFDwFNv78UWTOYea4U0-Jx6-mV7SjVur1Z-ZKm5EeUY3nQZb_C4gEdyQTBUlvXSDgwY46dccBqt6vkcfjBYrgcBsHP_Hyp6xGHu4qFGYpGIwUKF_t4N_igID_lCeNopg5rooT2A7F0jC7nm8WLD2G6Zh0Jf79E-f_F-IUWrHhzQSFuHQQQgRaAgJPfkJDha4WjXsmUw3Zi8qlc2TseZNugIKVOohtTfh6wjejDxLWA_QB8L80vwinaQEDQvlQBZPUXJoeTecsThIGL9IguEaHWeJ9r-tF9sQThkPTpUtlfiwM",
+          "token" : "qLE3A4f32nLO7pMxL5XP4DDoaV7Z-QO1-nU7f7iejyWm0ztMXyc8_5O8heD3_Kov8rFf38z3IXgizB6PeC30gQ=="
+        } ]
+      },
+      "username" : "u802872297_L6BpMRK6V"
+    }
+  },
+  "port" : 65002,
+  "useGatewayWithProxyJump" : false
+}
