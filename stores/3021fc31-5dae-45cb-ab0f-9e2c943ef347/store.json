@@ -10,22 +10,22 @@
       "type" : "localIdentity",
       "username" : "np131z_pharma",
       "password" : {
-        "secret" : {
-          "type" : "vault",
-          "encryptedValue" : "CmSXQAvaFz_tCaTDwW6fCEx25h8I_tThDVtwlb1DXDzMoDZ15w7VP7DpLaZjCNePOw=="
-        },
-        "encryptedToken" : {
-          "token" : "uxzCbww62ny4V-V8FxeJsz3OpEdsDWnL3VIAHmLQkDsW"
-        }
+        "secrets" : [ {
+          "name" : "vault",
+          "principal" : "be815152-05d2-4094-84d3-f0eea9200d5f",
+          "iteration" : 1,
+          "secret" : "TNhJAY3Xz540db8g_mI9nwCs_MIyKskiofPjrVR74X3LFS61TlnUqD67Z9AGWlowJA==",
+          "token" : "Vyh2N7gNJDqK5HTOT-G4uYCaXLtVJn0oUDTVpj0I4-w12lTwluIOWqe_veyg9qxA5YoI2I1j-HpiWtMDyqoxXQ=="
+        } ]
       },
       "sshIdentity" : {
-        "secret" : {
-          "type" : "vault",
-          "encryptedValue" : "V78HXyh-YL58PyGpwVYFskEBn6eEV-PYiLYL1Sj8xHhDbLiUCYoM3nh_ZaqMcsR6IruxCNiCb_Qehc0b6GEqiJWb6aQ0V7118eyy39QwUZRth-ZzNWvren_qnEfMuXZ0p_l6oXhrlbyOPFekf2DEnHcIIw2wfEnQpwTaTZHgJrwqPfRtnvOQravccMlLss1LIj6bB2m-PKgZ_OojVY8UG9MrKjCjNDz-OIyXkp_yxLay5HGlOJdr3xuE4MeEUR28HWFxQr85QEqQLZNo0CZAB7RlLdIk_QkzAjIe4L2vof6ERPhlkkUzJ7y565vyB2VGN2tUzmLfNlCbQA=="
-        },
-        "encryptedToken" : {
-          "token" : "uxzCbww62ny4V-V8FxeJsz3OpEdsDWnL3VIAHmLQkDsW"
-        }
+        "secrets" : [ {
+          "name" : "vault",
+          "principal" : "be815152-05d2-4094-84d3-f0eea9200d5f",
+          "iteration" : 1,
+          "secret" : "FuWLH-sDmXtiS8Zhvo_GkGgcEOLxUOMpAq2mEcewbK8zaZZsrO38b4XxwVPJ1dR2BAgq3d4UmjM7kSzliBRsuCtGYxzcPleC-cXuqXr3EayYdfnOgAfpoGZ6UyY3AlochTXdDM0RupjFUbjGGMjmZIdT59nC1MAlYRE9jI56CCQCxjLClrPdcaUzcP2chna89-05H53KX0_RHMGlkQ2Wvrhiu_-LRDwHUNnIaYY8FdqqdVA9bezSVMigmkL-76iwOYiHqRT-zMueYHZIDIngLCR_ELbFpNEhG_hE9qdsdNFhP3xlqS5TPGlPQl9sYrsB9YyhctVcUwNPcw==",
+          "token" : "Vyh2N7gNJDqK5HTOT-G4uYCaXLtVJn0oUDTVpj0I4-w12lTwluIOWqe_veyg9qxA5YoI2I1j-HpiWtMDyqoxXQ=="
+        } ]
       }
     }
   },
