@@ -1,12 +1,10 @@
 {
   "type" : "shellEnvironment",
   "commands" : null,
-  "host" : {
-    "storeId" : "0dd32aeb-128d-42bd-8072-6d3aeb98db98"
-  },
-  "shell" : {
-    "type" : "dash"
-  },
+  "host" : "0dd32aeb-128d-42bd-8072-6d3aeb98db98",
+  "shell" : "dash",
   "elevated" : false,
-  "scripts" : null
+  "user" : null,
+  "scripts" : null,
+  "defaultEnvironment" : null
 }
