@@ -5,8 +5,9 @@
   "breakOutCategoryUuid" : null,
   "color" : null,
   "icon" : null,
-  "freeze" : false,
+  "template" : false,
   "pinToTop" : false,
-  "orderIndex" : 0,
+  "orderIndex" : 205.0,
+  "created" : "2026-09-08T08:33:27.173618Z",
   "tags" : [ ]
 }
