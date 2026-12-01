@@ -2,7 +2,12 @@
   "uuid" : "a0eddfaf-3e5a-4677-bc39-c4ec744527c8",
   "name" : "dash",
   "categoryUuid" : "97458c07-75c0-4f9d-a06e-92d8cdf67c40",
-  "configuration" : {
-    "deletable" : true
-  }
+  "breakOutCategoryUuid" : null,
+  "color" : null,
+  "icon" : null,
+  "template" : false,
+  "pinToTop" : false,
+  "orderIndex" : 19,
+  "created" : "2026-09-08T08:33:27.173618Z",
+  "tags" : [ ]
 }
