@@ -1,6 +1,6 @@
 {
   "type" : "ssh",
-  "proxy" : "f0ec68aa-63f5-405c-b178-9a4454556d6b",
+  "gateway" : "f0ec68aa-63f5-405c-b178-9a4454556d6b",
   "useGatewayWithProxyJump" : false,
   "host" : "2z9o0.ftp.infomaniak.com",
   "port" : 22,
@@ -10,26 +10,27 @@
       "type" : "localIdentity",
       "username" : "2z9o0_web2",
       "password" : {
-        "secret" : {
-          "type" : "vault",
-          "encryptedValue" : "QX4iZ8NKPWvT93Iwoc2hvp3-GdC-H-0JO-30B33V42qcQMm4FS_zmwNCC995EMNKx4V3"
-        },
-        "encryptedToken" : {
-          "token" : "OTatUfbpcAoNimVQY9H1RcGraeN3bjmCaAUsBkgu0ERJ"
-        }
+        "secrets" : [ {
+          "name" : "vault",
+          "principal" : "be815152-05d2-4094-84d3-f0eea9200d5f",
+          "iteration" : 1,
+          "secret" : "dKFiBtcID7iY0QXJWr2x3929oRyUV1Y4lB8_berMOkyl4C-BgxmF3w_tIWEWX8YKZQ==",
+          "token" : "Vyh2N7gNJDqK5HTOT-G4uYCaXLtVJn0oUDTVpj0I4-w12lTwluIOWqe_veyg9qxA5YoI2I1j-HpiWtMDyqoxXQ=="
+        } ]
       },
       "sshIdentity" : {
-        "secret" : {
-          "type" : "vault",
-          "encryptedValue" : "8A-v_kgFp6aY8sdKdSPcLpyumPy4lA8JjZXEc0_NDx5_Q8pbrEwvg-DY1ECzcNWnRzdJKNwwVSm-wgpeS1U0cKoGjZcFxk3rWAGuUUA0ulZ6n0trwYvbEcTSYRoX86N4dvsiavArB8cDZ584ovpYXoFSLWSdZ0mJh31UFfESvC9jBHCNf5mUZWtSF1PcywmZ66OM65u-EMcGqoCMmrVWZm2hQARw"
-        },
-        "encryptedToken" : {
-          "token" : "OTatUfbpcAoNimVQY9H1RcGraeN3bjmCaAUsBkgu0ERJ"
-        }
+        "secrets" : [ {
+          "name" : "vault",
+          "principal" : "be815152-05d2-4094-84d3-f0eea9200d5f",
+          "iteration" : 1,
+          "secret" : "rtnCJNFvBpl2Zs1owCRcl5c2nDPDcvNvt_Fq3Spxjy6XUabn4UgVbkGPwIKL5qx2E5Tq90Odc_Y2c-DV3ymdfhRMGtKrjfw_naNX4l388YfdjjVVOOyxiOC-KU3iY2-hbqG6xl1Ilza_Li4czFjN1SBUuxFHOsX8HfYJQEzsQqLG9Mpwra75naA5ybixN6B8iRXhmChjKRZ0-AIweB4=",
+          "token" : "Vyh2N7gNJDqK5HTOT-G4uYCaXLtVJn0oUDTVpj0I4-w12lTwluIOWqe_veyg9qxA5YoI2I1j-HpiWtMDyqoxXQ=="
+        } ]
       }
     }
   },
   "dontInteractWithSystem" : false,
   "forwardX11" : false,
+  "disableShellInitTimeout" : null,
   "additionalOptions" : null
 }
