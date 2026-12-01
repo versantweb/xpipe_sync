@@ -1,23 +1,36 @@
 {
   "type" : "ssh",
-  "proxy" : {
-    "storeId" : "f0ec68aa-63f5-405c-b178-9a4454556d6b"
-  },
+  "gateway" : "f0ec68aa-63f5-405c-b178-9a4454556d6b",
+  "useGatewayWithProxyJump" : null,
   "host" : "bwpm.ftp.sharedbox.com",
   "port" : 22,
-  "user" : "bwpm_versantweb",
-  "password" : {
+  "identity" : {
     "type" : "inPlace",
-    "value" : {
-      "secret" : {
-        "type" : "vault",
-        "encryptedValue" : "69wUvdjDqa31gvaKv7xYFUfNLzucoFsZ3zX5TvLKpRReCmItigYrbQ=="
+    "identityStore" : {
+      "type" : "localIdentity",
+      "username" : "bwpm_versantweb",
+      "password" : {
+        "secrets" : [ {
+          "name" : "vault",
+          "principal" : "be815152-05d2-4094-84d3-f0eea9200d5f",
+          "iteration" : 1,
+          "secret" : "jnKsP99nZXSht3_Y_w9SasudxBJl68ErOhnbNyLgt4MP1p9NP6BxJl4SdlzM8ORNv6b-LrD1MmhEyaB-7w31fhsRF0bnV7luNr_jzGTBCp0-oCLja9sj1HR0W8qDGIaCQEE8jzsDwDzp46pE4OQzXAWbpvxLmiAjjc7Swt4il9c2MVltPNaklb1ejd_43rAXfBpOoSX0awYoqwyXupkoeFz6FFT3Uddv-dgJfGXjaXl9mA==",
+          "token" : "Vyh2N7gNJDqK5HTOT-G4uYCaXLtVJn0oUDTVpj0I4-w12lTwluIOWqe_veyg9qxA5YoI2I1j-HpiWtMDyqoxXQ=="
+        } ]
+      },
+      "sshIdentity" : {
+        "secrets" : [ {
+          "name" : "vault",
+          "principal" : "be815152-05d2-4094-84d3-f0eea9200d5f",
+          "iteration" : 1,
+          "secret" : "OY5Tfzzr1gjr1qYgk59zgqAxLtPgpCEhJRkl0HOIsxuSqeOLpWth0EQ_GevLWr-cBA==",
+          "token" : "Vyh2N7gNJDqK5HTOT-G4uYCaXLtVJn0oUDTVpj0I4-w12lTwluIOWqe_veyg9qxA5YoI2I1j-HpiWtMDyqoxXQ=="
+        } ]
       }
     }
   },
-  "identityStrategy" : {
-    "type" : "none"
-  },
   "dontInteractWithSystem" : false,
-  "forwardX11" : false
+  "forwardX11" : false,
+  "disableShellInitTimeout" : null,
+  "additionalOptions" : null
 }
