@@ -1,6 +1,6 @@
 {
   "type" : "ssh",
-  "proxy" : "f0ec68aa-63f5-405c-b178-9a4454556d6b",
+  "gateway" : "f0ec68aa-63f5-405c-b178-9a4454556d6b",
   "useGatewayWithProxyJump" : false,
   "host" : "p85evl.ftp.infomaniak.com",
   "port" : 22,
@@ -10,26 +10,27 @@
       "type" : "localIdentity",
       "username" : "p85evl_versantweb",
       "password" : {
-        "secret" : {
-          "type" : "vault",
-          "encryptedValue" : "RDguPPKqhChehf5nLkvVygWIeROIWCttwqkR_zj4D4doWNOrTRP8V5sS8NVwmxjVaPseFVI_qrBONh-P99HQe39kMWEE8EIhnC3kvvYvM0n-FL1kBuiicHV4_bVFPF9Z7QRIIdk-lMlcPCpka23pLqHnjtmYMx99qmd8hyYdinr619qvgCrMRYMIoSR01qb40TkRM8WkZeYGDBQQoW8gpbX1OyJXNwndlxe1kAw3mxqTc-Wo-EVr"
-        },
-        "encryptedToken" : {
-          "token" : "SuDN13LCcJqVYlU9IV8Dlc-aFZc2oR-7ZOi0vs9esR8f"
-        }
+        "secrets" : [ {
+          "name" : "vault",
+          "principal" : "be815152-05d2-4094-84d3-f0eea9200d5f",
+          "iteration" : 1,
+          "secret" : "Y1bWhv0DCW6NLJbTqKOpygVVjBKKvEKAXQn9fiBBQn3Yd3RfZCcZ2cIBDpMxc2ZH9t4HfgoJxCedFwNobpRRDGeauom437ZigZTfsN4tM3DtHc5SHrFxxkzTgbRDblmLTpzx7Tkm7SqdqHhGzkoh3V2BqQzL1FdVmZkc9e3V68lN9mPCdee6HLnRfGLFxVwe8hzpmiL-j1S27byfxMeUxf9EMTD8CV_NAeXPZCsa1QGmOQ==",
+          "token" : "Vyh2N7gNJDqK5HTOT-G4uYCaXLtVJn0oUDTVpj0I4-w12lTwluIOWqe_veyg9qxA5YoI2I1j-HpiWtMDyqoxXQ=="
+        } ]
       },
       "sshIdentity" : {
-        "secret" : {
-          "type" : "vault",
-          "encryptedValue" : "mN4TqyMJfJmiR0c8LhAt0bp5NsyhM4avX3tDJrFc4xCtywK9rkepvlpG-ba7uaOC8Nfz"
-        },
-        "encryptedToken" : {
-          "token" : "SuDN13LCcJqVYlU9IV8Dlc-aFZc2oR-7ZOi0vs9esR8f"
-        }
+        "secrets" : [ {
+          "name" : "vault",
+          "principal" : "be815152-05d2-4094-84d3-f0eea9200d5f",
+          "iteration" : 1,
+          "secret" : "u5QneeuaxIPORkJB_Py81K5HnqGvyDMFmWV1bPI1zWZlh2JqXsp909DLbvrjGs62Bg==",
+          "token" : "Vyh2N7gNJDqK5HTOT-G4uYCaXLtVJn0oUDTVpj0I4-w12lTwluIOWqe_veyg9qxA5YoI2I1j-HpiWtMDyqoxXQ=="
+        } ]
       }
     }
   },
   "dontInteractWithSystem" : false,
   "forwardX11" : false,
+  "disableShellInitTimeout" : null,
   "additionalOptions" : null
 }
