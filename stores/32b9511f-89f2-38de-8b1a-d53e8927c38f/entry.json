@@ -2,7 +2,12 @@
   "uuid" : "32b9511f-89f2-38de-8b1a-d53e8927c38f",
   "name" : "Shell Environments",
   "categoryUuid" : "97458c07-75c0-4f9d-a06e-92d8cdf67c40",
-  "configuration" : {
-    "deletable" : true
-  }
+  "breakOutCategoryUuid" : null,
+  "color" : null,
+  "icon" : null,
+  "template" : false,
+  "pinToTop" : false,
+  "orderIndex" : 7,
+  "created" : "2026-09-08T08:33:27.173618Z",
+  "tags" : [ ]
 }
