@@ -1,12 +1,13 @@
 {
   "uuid" : "68ad1e2d-b5ef-4e0c-b635-1a46996fd0bd",
-  "name" : "Bénévoles, CSU-NVB",
+  "name" : "Bénévoles, CSU-NVB - Metronem - A4S - ADOPS",
   "categoryUuid" : "97458c07-75c0-4f9d-a06e-92d8cdf67c40",
   "breakOutCategoryUuid" : null,
   "color" : null,
   "icon" : null,
-  "freeze" : false,
+  "template" : false,
   "pinToTop" : false,
-  "orderIndex" : 0,
+  "orderIndex" : 252.0,
+  "created" : "2026-09-08T08:33:27.173618Z",
   "tags" : [ ]
 }
