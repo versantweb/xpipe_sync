@@ -1,21 +1,22 @@
 {
   "type" : "ssh",
+  "additionalOptions" : null,
+  "disableShellInitTimeout" : false,
+  "dontInteractWithSystem" : false,
+  "forwardX11" : false,
   "gateway" : "f0ec68aa-63f5-405c-b178-9a4454556d6b",
-  "useGatewayWithProxyJump" : null,
   "host" : "ezpa.ftp.infomaniak.com",
-  "port" : 22,
   "identity" : {
     "type" : "inPlace",
     "identityStore" : {
       "type" : "localIdentity",
-      "username" : "ezpa_versantweb",
       "password" : {
         "secrets" : [ {
           "name" : "vault",
           "principal" : "be815152-05d2-4094-84d3-f0eea9200d5f",
           "iteration" : 1,
-          "secret" : "iDmL3ornItdGZe25DCyJzocDJKqwvomakDQMg1XQ_MAR0cfjnzd6EVApca9j3_v8sjPwnwBTp0R-gnbvG3pEbPJmydKrU_YXTxHj41nRjKw1Z9jOuc2ZOMC6BZJMxgk27BLMJKJ8aCJU2esYhIYGjV_Wwd-SUKNXVC9GRc2DVBVNE1_b9QxUrsN_Usatpz4nS1CMt_Xwaq6vYe3LaZvlEz7aRuRpKTeXN2Y2uq3w",
-          "token" : "Vyh2N7gNJDqK5HTOT-G4uYCaXLtVJn0oUDTVpj0I4-w12lTwluIOWqe_veyg9qxA5YoI2I1j-HpiWtMDyqoxXQ=="
+          "secret" : "1RPvltqceorDEjesn8ENHnSwUqaj0g5QT21BgKTJxYp0YbAnLj3Dt7Xe2rCH6ytzL6dmt7Hbg4qvUYfYq0BGvQmFE6yATItnyKKrfxUMoreKH75tGpSm84j77OzSj847hds2fvAF8LDMxf3fK7OUWIo0VeeeGN6tZFvNuMW6SGrRMqa2XGhWQbEQp-ONiLK9mnddI4IAFLtf9AESQeQjZZW9SupPBICuAGsaG-43EhgFdrQa",
+          "token" : "5a06AhdGtOkBXicrhZmM_YCUoUobin-IxFjYfoK0bCqx3LxWxoktxC8GpDyLBciwvMu0MmXAClzkW0AONlK0wA=="
         } ]
       },
       "sshIdentity" : {
@@ -23,14 +24,13 @@
           "name" : "vault",
           "principal" : "be815152-05d2-4094-84d3-f0eea9200d5f",
           "iteration" : 1,
-          "secret" : "hj-aCff4xPfMTd7rfr3i71NtbkxBCsSil9VBvUJ-9Wii9KThPLHrDcI-UaIDk3RpjA==",
-          "token" : "Vyh2N7gNJDqK5HTOT-G4uYCaXLtVJn0oUDTVpj0I4-w12lTwluIOWqe_veyg9qxA5YoI2I1j-HpiWtMDyqoxXQ=="
+          "secret" : "G35I8bpRbMenIvqE2yegs3U_ngQSBptwe9r4P-6CDXVWJtv72FY--BHbwZI8OxGL0lMK",
+          "token" : "gvI5oZcTL1yjGI8EmE72e1wHvqKgEHlR2HHiUaVZBuf36XzYmti8r2-sLArKteDLhkNiIbIggrqHN6jKVRpwHA=="
         } ]
-      }
+      },
+      "username" : "ezpa_versantweb"
     }
   },
-  "dontInteractWithSystem" : false,
-  "forwardX11" : false,
-  "disableShellInitTimeout" : null,
-  "additionalOptions" : null
+  "port" : 22,
+  "useGatewayWithProxyJump" : false
 }
