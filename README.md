@@ -6,12 +6,11 @@ You can sync with this repository in all XPipe application instances the same wa
 
 ## Category list
 
-- **Connections**
+- **All connections**
   - [**Default**](categories/97458c07-75c0-4f9d-a06e-92d8cdf67c40)
-- **Scripts**
+- **All scripts**
   - [**Custom**](categories/d3496db5-b709-41f9-abc0-ee0a660fbab9)
-- **Identities**
-- **Macros**
+- **All identities**
 
 ## Connection list
 
@@ -22,6 +21,10 @@ You can sync with this repository in all XPipe application instances the same wa
     - [**bash**](stores/f3fd5bf3-d101-4dc0-93ec-da61a16432f7)
     - [**dash**](stores/4a1f6e36-e88f-494f-ad4d-ccb86429cbb7)
     - [**root**](stores/8c5b5eb9-f606-4b3b-b776-4c0998365c36)
+- [**Association 2015**](stores/9eb02721-d996-41be-8af2-84db00160242)
+  - [**Shell environments**](stores/e504c52e-1dcc-4c2e-9dac-cfeacbcb9850)
+    - [**bash**](stores/acf9e712-f104-4ca9-a7a5-504122a81579)
+    - [**sh**](stores/05d9bb65-397e-46e6-bf1e-22b07be9fdf1)
 - [**Asur Formation**](stores/40b080bc-f7a8-4d10-ad3e-06b16036f1ae)
   - [**Shell Environments**](stores/0a4bd47f-bebf-35b9-9aee-4676d183c5ca)
     - [**bash**](stores/70ad7cda-b053-464f-b1cb-93dd053302f9)
@@ -42,12 +45,12 @@ You can sync with this repository in all XPipe application instances the same wa
     - [**bash**](stores/4fbfe685-a5ec-42b8-83bc-e1da19759e32)
     - [**dash**](stores/9da6c9bb-7625-4823-818f-c844220eafd2)
     - [**sudo**](stores/3e98eac5-c31e-45c0-9f18-07f0c7c812e8)
-- [**Burotec - Zigzago - Cardicchi**](stores/5eec379e-8034-4e81-9adb-b7684a1f43c2)
+- [**Burotec - Zigzago - Cardicchi - Marmy**](stores/5eec379e-8034-4e81-9adb-b7684a1f43c2)
   - [**Shell Environments**](stores/d31dd7f7-e6b4-3493-910b-b46cf3e7595d)
     - [**bash**](stores/a5bb0354-969b-4ebc-aae1-f627dbf2040b)
     - [**dash**](stores/a81e7ade-12fe-42fa-9849-d0c7819e377d)
     - [**root**](stores/f156fc1c-29af-4367-8b37-dbc8eff295bf)
-- [**Bénévoles, CSU-NVB**](stores/68ad1e2d-b5ef-4e0c-b635-1a46996fd0bd)
+- [**Bénévoles, CSU-NVB - Metronem - A4S - ADOPS**](stores/68ad1e2d-b5ef-4e0c-b635-1a46996fd0bd)
   - [**Shell Environments**](stores/8278d5f4-58ff-3e41-9794-640ae2c55e2e)
     - [**bash**](stores/fdd8b63a-0a6a-46e7-8daa-3903acbaa679)
     - [**dash**](stores/4aab1dc1-faa5-4658-b6ab-eb12ba9977df)
@@ -274,14 +277,17 @@ empty
 
 You have the option to fetch any sensitive information like passwords from outside sources like password managers or enter them at connection time through a prompt window. In that case, XPipe doesn't have to store any secrets itself.
 
-In case you choose to store passwords and other secrets within XPipe, all sensitive information is encrypted when it is saved using AES with either:
+In case you choose to store passwords and other secrets within XPipe, all sensitive information is encrypted when it is saved with either:
 
 - A dynamically generated key file `vaultkey` (The data can then only be decrypted with that file present)
 - A custom passphrase that can be set for your user in the vault settings menu (This option can only as secure as the password you choose)
+- Role-based secret encryption keys for team vaults (Data can only be decrypted by having access to a certain role and its secret key)
+
+See the vault access settings menu for configuring the vault access.
 
 By default, general connection data is not encrypted, only secrets are.
 So things like hostnames and usernames are stored without encryption, which is in line with many other tools.
-There is an available setting in the vault settings menu to encrypt all connection data if you want to do that.
+There is an available setting in the vault access settings menu to encrypt all connection data if you want to do that.
 
 ## Cloning the repository on other systems
 
@@ -317,4 +323,6 @@ The sync settings for a category are inherited by default from its parent if not
 
 ### Local connections are not synced
 
-Any connection located under the local machine can not be shared as it refers to connections and data that are only available on the local system.
+Any connections located under the local machine are not synced as they are only available on the local system. You can sync any other types of remote connections like SSH connections.
+
+Some types of connection entries that are local by default, e.g. an SSH config file, can be configured to sync by syncing the underlying data, e.g. files, with this repository as well. You can find details for each type of connection entry at https://docs.xpipe.io/.
