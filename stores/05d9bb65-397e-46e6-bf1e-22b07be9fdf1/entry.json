@@ -1,0 +1,13 @@
+{
+  "uuid" : "05d9bb65-397e-46e6-bf1e-22b07be9fdf1",
+  "name" : "sh",
+  "categoryUuid" : "97458c07-75c0-4f9d-a06e-92d8cdf67c40",
+  "breakOutCategoryUuid" : null,
+  "color" : null,
+  "icon" : null,
+  "template" : false,
+  "pinToTop" : false,
+  "orderIndex" : 256.0,
+  "created" : "2026-09-23T15:45:50.523869700Z",
+  "tags" : [ ]
+}
