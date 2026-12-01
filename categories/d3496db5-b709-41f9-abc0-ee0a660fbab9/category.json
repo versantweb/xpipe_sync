@@ -1,6 +1,17 @@
 {
   "uuid" : "d3496db5-b709-41f9-abc0-ee0a660fbab9",
   "name" : "Custom",
-  "share" : true,
-  "parentUuid" : "19024cf9-d192-41a9-88a6-a22694cf716a"
+  "parentUuid" : "19024cf9-d192-41a9-88a6-a22694cf716a",
+  "config" : {
+    "color" : null,
+    "confirmAllConfigurationChanges" : null,
+    "confirmAllModifications" : null,
+    "defaultGatewayStore" : null,
+    "defaultIdentityStore" : null,
+    "dontAllowScripts" : null,
+    "sync" : true
+  },
+  "icon" : null,
+  "orderIndex" : 264.0,
+  "created" : "1970-01-01T00:00:00Z"
 }
