@@ -1,10 +1,10 @@
 {
   "type" : "shellEnvironment",
   "commands" : null,
-  "host" : {
-    "storeId" : "5459cfc6-daad-471d-b114-c6e769109c00"
-  },
+  "host" : "5459cfc6-daad-471d-b114-c6e769109c00",
   "shell" : "bash",
   "elevated" : false,
-  "scripts" : null
+  "user" : null,
+  "scripts" : null,
+  "defaultEnvironment" : null
 }
