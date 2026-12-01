@@ -1,6 +1,4 @@
 {
   "type" : "shellEnvironmentGroup",
-  "parent" : {
-    "storeId" : "35e5af15-ba87-4451-a7fe-d225ba63f798"
-  }
+  "parent" : "35e5af15-ba87-4451-a7fe-d225ba63f798"
 }
