@@ -1,6 +1,7 @@
 {
   "type" : "ssh",
-  "proxy" : "f0ec68aa-63f5-405c-b178-9a4454556d6b",
+  "gateway" : "f0ec68aa-63f5-405c-b178-9a4454556d6b",
+  "useGatewayWithProxyJump" : null,
   "host" : "d033fv.ftp.infomaniak.com",
   "port" : 22,
   "identity" : {
@@ -9,27 +10,27 @@
       "type" : "localIdentity",
       "username" : "d033fv_inline_hockey",
       "password" : {
-        "secret" : {
-          "type" : "vault",
-          "encryptedValue" : "30EZ9rHxPyzs4rDHeiaYnP1EX1yNgw8BwN5Vx8M1zxhmR3m6KSyrwcND06v6i_FRcV8p"
-        },
-        "encryptedToken" : {
-          "token" : "fJwwHiT3AtMzjyXLztRz2Doe-80EJvHhYMjGgZ5csNYf"
-        }
+        "secrets" : [ {
+          "name" : "vault",
+          "principal" : "be815152-05d2-4094-84d3-f0eea9200d5f",
+          "iteration" : 1,
+          "secret" : "bQ8k7Z9mjiHid1BO5R8HviilrSS2Ojdb2xFcl6PyEG-kG7BRP5E7ff737hp1k1Jo_w==",
+          "token" : "Vyh2N7gNJDqK5HTOT-G4uYCaXLtVJn0oUDTVpj0I4-w12lTwluIOWqe_veyg9qxA5YoI2I1j-HpiWtMDyqoxXQ=="
+        } ]
       },
       "sshIdentity" : {
-        "secret" : {
-          "type" : "vault",
-          "encryptedValue" : "I0Pa2RzRXf3ZYMJZKmOEo83RaBkV9Frlrh6TaD1kJcDMoBNcr953c5rc5Pbx-LhaXPoJV2AZQ7KQaH5wRs96e-tlyeFRwwlU-MjI3vHE0pEC9L8HVOgdLg9ra0epxZdJakKGW7UoYzuwG0zO-DuwZdBFt2_n9uTPqkMR70QUgOxRYJTJ9cTn0DgDhcAuFFL8jJJPSApJ40oi-1PwqSPa_Rw8Q0HS7WquKHJIqWOfzD27PUOM9Zk8I_aPH_znqhdaFhGqBqSP7Wy8tMKjPC_4TAvzDCO_5k-CaP-a-1PO6FsIvTw4rWU_5HCMh07clxcDvjZC9feltExHUwwhK4vtxvEmF_TErYQ77jk4VU-essm1dz3yXCL23MW7-A=="
-        },
-        "encryptedToken" : {
-          "token" : "fJwwHiT3AtMzjyXLztRz2Doe-80EJvHhYMjGgZ5csNYf"
-        }
+        "secrets" : [ {
+          "name" : "vault",
+          "principal" : "be815152-05d2-4094-84d3-f0eea9200d5f",
+          "iteration" : 1,
+          "secret" : "ZjgLiphSbG0KK_ZkxyPo6Fm2vaIe3omGGrPbCZwkQnJdUoWPSvPANFgX2koAIQRvV1ZOjHUu36e4B0bXQ2a05NaT9S4cUYcf0FqjgtyupxfbPy4uZTmFQ2kD8-QWq4MthpGUFO4V0US6HNnDVNpyPI7Ubw2zeBDDzj0FSq0MojD4RDPpdBx51OZtvTDhRH-fiLxQe6Iytcy1TXRhtZPOywB8R--8-sqBXmJuCFobMqM1FFANsByAX1R9ZZTr2rQQ5XJbVhsIIwbPiRNFGwBKM79og7f2josBae2q2nM2vUVED0SSoi2rcXf33Uyb1FQR3bl4dqiyA2WZr6lbnnFwLGMbWvYLFMhRxRCW4qbw3kjrEVd_jRBUwWTPmAxhVdmp1CVrR5LE_vw=",
+          "token" : "Vyh2N7gNJDqK5HTOT-G4uYCaXLtVJn0oUDTVpj0I4-w12lTwluIOWqe_veyg9qxA5YoI2I1j-HpiWtMDyqoxXQ=="
+        } ]
       }
     }
   },
   "dontInteractWithSystem" : false,
   "forwardX11" : false,
-  "jumpServer" : false,
+  "disableShellInitTimeout" : null,
   "additionalOptions" : null
 }
