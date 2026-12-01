@@ -2,7 +2,12 @@
   "uuid" : "d650e5ee-dd86-4e31-b954-9632050c5511",
   "name" : "sh",
   "categoryUuid" : "97458c07-75c0-4f9d-a06e-92d8cdf67c40",
-  "configuration" : {
-    "deletable" : true
-  }
+  "breakOutCategoryUuid" : null,
+  "color" : null,
+  "icon" : null,
+  "template" : false,
+  "pinToTop" : false,
+  "orderIndex" : 114,
+  "created" : "2026-09-08T08:33:27.173618Z",
+  "tags" : [ ]
 }
