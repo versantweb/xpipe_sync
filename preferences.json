@@ -1,17 +1,11 @@
 {
+  "hideVaultEntryNames" : false,
   "dontAutomaticallyStartVmSshServer" : false,
   "dontAcceptNewHostKeys" : false,
-  "disableTerminalRemotePasswordPreparation" : false,
+  "backgroundSessionInactivityTimeout" : null,
+  "iconSources" : [ ],
   "alwaysConfirmElevation" : false,
   "dontCachePasswords" : false,
-  "denyTempScriptCreation" : false,
-  "encryptAllVaultData" : false,
-  "workspaceLock" : "",
-  "apiKey" : "a4110b26-735d-4198-ae90-d9808c5b6d7d",
-  "enableHttpApi" : false,
-  "dontAllowTerminalRestart" : false,
-  "passwordManager" : null,
-  "iconSources" : [ ],
-  "hideVaultEntryNames" : false,
-  "backgroundSessionInactivityTimeout" : null
+  "syncMode" : "instant",
+  "encryptAllVaultData" : false
 }
