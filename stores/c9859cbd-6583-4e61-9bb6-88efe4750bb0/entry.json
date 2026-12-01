@@ -2,7 +2,12 @@
   "uuid" : "c9859cbd-6583-4e61-9bb6-88efe4750bb0",
   "name" : "root",
   "categoryUuid" : "97458c07-75c0-4f9d-a06e-92d8cdf67c40",
-  "configuration" : {
-    "deletable" : true
-  }
+  "breakOutCategoryUuid" : null,
+  "color" : null,
+  "icon" : null,
+  "template" : false,
+  "pinToTop" : false,
+  "orderIndex" : 24,
+  "created" : "2026-09-08T08:33:27.173618Z",
+  "tags" : [ ]
 }
