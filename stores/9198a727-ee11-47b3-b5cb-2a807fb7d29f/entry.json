@@ -2,7 +2,12 @@
   "uuid" : "9198a727-ee11-47b3-b5cb-2a807fb7d29f",
   "name" : "bash",
   "categoryUuid" : "97458c07-75c0-4f9d-a06e-92d8cdf67c40",
-  "configuration" : {
-    "deletable" : true
-  }
+  "breakOutCategoryUuid" : null,
+  "color" : null,
+  "icon" : null,
+  "template" : false,
+  "pinToTop" : false,
+  "orderIndex" : 116,
+  "created" : "2026-09-08T08:33:27.173618Z",
+  "tags" : [ ]
 }
