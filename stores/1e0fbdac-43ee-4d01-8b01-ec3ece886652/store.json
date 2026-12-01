@@ -10,26 +10,27 @@
       "type" : "localIdentity",
       "username" : "kz1dv7_lelab",
       "password" : {
-        "secret" : {
-          "type" : "vault",
-          "encryptedValue" : "gUz3YSvHhSNqUkW-zTLr94DVcMj8NcJF0TLl-DhkvdRG0xcKtg7YYOLmwG_jKbkI3Io74nKPKKY_FGd7Jc-ZNNXXibrMAqWZheeIl53KBqJSMvteSnWTYds8V2i3Rq66QJ9llTzlEscKLynoJj2Ix3reXyqflxDZt5NcWjNGWU1Vo5WMKrjklAuJB6Ujk8LjDzvXhQpRIQ2zR2uWk4ULwC193L3nG0a_ARDRhXUFkx8V5qlhfsBZ"
-        },
-        "encryptedToken" : {
-          "token" : "rDiwCwwh0hMt9Z5hOEpz_cPo7sTPB240hqe-6976CDZM"
-        }
+        "secrets" : [ {
+          "name" : "vault",
+          "principal" : "be815152-05d2-4094-84d3-f0eea9200d5f",
+          "iteration" : 1,
+          "secret" : "1GmsD80YUF6g9gHul46LaBVYUW1p4AZhjpvI7uJlu5isHiQqde-b-llE-PrwZyNUlQKaQHZt6j8rZaRt4iMm80Q-MmHOP_qcLj4rU2ka0KdvxEBhHn9kwOWyZBVp7g1GYHEJoZGQ9yVZw5Pv_0vEGeux5Xa7yxAAV5FMOIFzfSyNaJ1nEYcR35vhVCh7R5DmeHhFlVdv1G3XplOXVNd-Klm4Yk9ytxHw8xu3pK6IcyHDKA==",
+          "token" : "Vyh2N7gNJDqK5HTOT-G4uYCaXLtVJn0oUDTVpj0I4-w12lTwluIOWqe_veyg9qxA5YoI2I1j-HpiWtMDyqoxXQ=="
+        } ]
       },
       "sshIdentity" : {
-        "secret" : {
-          "type" : "vault",
-          "encryptedValue" : "kgSl6Xbycf2Zz8il6X9XnG59nT5WW0ph2eOZZSuuj8J1hl_XSZFIviok8HhGuHn8b6OR"
-        },
-        "encryptedToken" : {
-          "token" : "rDiwCwwh0hMt9Z5hOEpz_cPo7sTPB240hqe-6976CDZM"
-        }
+        "secrets" : [ {
+          "name" : "vault",
+          "principal" : "be815152-05d2-4094-84d3-f0eea9200d5f",
+          "iteration" : 1,
+          "secret" : "pv_inVtdCDEUcSYzefG0ltDYWFI2F_gx5yjSSSlVH4FLuhMETonb5GHvOz_2Y7DglQ==",
+          "token" : "Vyh2N7gNJDqK5HTOT-G4uYCaXLtVJn0oUDTVpj0I4-w12lTwluIOWqe_veyg9qxA5YoI2I1j-HpiWtMDyqoxXQ=="
+        } ]
       }
     }
   },
   "dontInteractWithSystem" : false,
   "forwardX11" : false,
+  "disableShellInitTimeout" : null,
   "additionalOptions" : null
 }
