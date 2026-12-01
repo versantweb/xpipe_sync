@@ -1,19 +1,36 @@
 {
   "type" : "ssh",
-  "proxy" : {
-    "storeId" : "f0ec68aa-63f5-405c-b178-9a4454556d6b"
-  },
+  "gateway" : "f0ec68aa-63f5-405c-b178-9a4454556d6b",
+  "useGatewayWithProxyJump" : null,
   "host" : "e59vv.ftp.infomaniak.com",
   "port" : 22,
-  "user" : "e59vv_versantweb",
-  "password" : {
+  "identity" : {
     "type" : "inPlace",
-    "value" : {
-      "type" : "default",
-      "encryptedValue" : "H6ev4ZzuTwMzJdIUP3JkcyGxOg7NLdVJxhIDoAZmECWPb4OxPrpo"
+    "identityStore" : {
+      "type" : "localIdentity",
+      "username" : "e59vv_versantweb",
+      "password" : {
+        "secrets" : [ {
+          "name" : "vault",
+          "principal" : "be815152-05d2-4094-84d3-f0eea9200d5f",
+          "iteration" : 1,
+          "secret" : "esGOj2N-emF8ceGeexMuOKuKV7zTglfU7zwFwOhD54Y8AWZPc3v9-mlUiCJpDtWWcXOAV8zhb1fkyQ-nwKddyAbNXahJLA5X_xojXv_2P2Ann7vBHyKL21wFhmosV5JiEc-0ne55e2owRhPkzx9L7Or1lwSx7kqvxxZcFJiiTnI5y70ohMMZoCkDy8N7bxiduhZJ4ak1RglgZsaSW-tkwm_ZkVvsLJdk_rZVkxyw",
+          "token" : "Vyh2N7gNJDqK5HTOT-G4uYCaXLtVJn0oUDTVpj0I4-w12lTwluIOWqe_veyg9qxA5YoI2I1j-HpiWtMDyqoxXQ=="
+        } ]
+      },
+      "sshIdentity" : {
+        "secrets" : [ {
+          "name" : "vault",
+          "principal" : "be815152-05d2-4094-84d3-f0eea9200d5f",
+          "iteration" : 1,
+          "secret" : "sO0kkV7HzEbqUy7e1jAV0S2fOx2Hdy99Z1nufIaXDq2Wg8wuETrdp4pXWcgN2ctkFQ==",
+          "token" : "Vyh2N7gNJDqK5HTOT-G4uYCaXLtVJn0oUDTVpj0I4-w12lTwluIOWqe_veyg9qxA5YoI2I1j-HpiWtMDyqoxXQ=="
+        } ]
+      }
     }
   },
-  "identityStrategy" : {
-    "type" : "none"
-  }
+  "dontInteractWithSystem" : null,
+  "forwardX11" : null,
+  "disableShellInitTimeout" : null,
+  "additionalOptions" : null
 }
