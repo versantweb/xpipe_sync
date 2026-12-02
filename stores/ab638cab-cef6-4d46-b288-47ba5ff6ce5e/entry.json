@@ -1,0 +1,13 @@
+{
+  "uuid" : "ab638cab-cef6-4d46-b288-47ba5ff6ce5e",
+  "name" : "sudo",
+  "categoryUuid" : "97458c07-75c0-4f9d-a06e-92d8cdf67c40",
+  "breakOutCategoryUuid" : null,
+  "color" : null,
+  "icon" : null,
+  "template" : false,
+  "pinToTop" : false,
+  "orderIndex" : 268.0,
+  "created" : "2026-12-02T14:47:14.021523100Z",
+  "tags" : [ ]
+}
