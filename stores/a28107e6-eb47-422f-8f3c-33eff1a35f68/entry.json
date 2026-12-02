@@ -1,0 +1,13 @@
+{
+  "uuid" : "a28107e6-eb47-422f-8f3c-33eff1a35f68",
+  "name" : "Shell environments",
+  "categoryUuid" : "97458c07-75c0-4f9d-a06e-92d8cdf67c40",
+  "breakOutCategoryUuid" : null,
+  "color" : null,
+  "icon" : null,
+  "template" : false,
+  "pinToTop" : false,
+  "orderIndex" : 267.0,
+  "created" : "2026-12-02T14:47:14.021523100Z",
+  "tags" : [ ]
+}
