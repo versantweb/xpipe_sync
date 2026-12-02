@@ -1,0 +1,13 @@
+{
+  "uuid" : "537dce45-d223-4e7a-bdf0-d86b5a5de45a",
+  "name" : "VSD - Infomaniak",
+  "categoryUuid" : "97458c07-75c0-4f9d-a06e-92d8cdf67c40",
+  "breakOutCategoryUuid" : null,
+  "color" : null,
+  "icon" : null,
+  "template" : false,
+  "pinToTop" : false,
+  "orderIndex" : 266.0,
+  "created" : "2026-12-02T14:47:10.247585200Z",
+  "tags" : [ ]
+}

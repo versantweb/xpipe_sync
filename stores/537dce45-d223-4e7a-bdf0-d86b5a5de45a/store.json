@@ -1,0 +1,36 @@
+{
+  "type" : "ssh",
+  "additionalOptions" : null,
+  "disableShellInitTimeout" : false,
+  "dontInteractWithSystem" : false,
+  "forwardX11" : false,
+  "gateway" : null,
+  "host" : "p85evl.ftp.infomaniak.com",
+  "identity" : {
+    "type" : "inPlace",
+    "identityStore" : {
+      "type" : "localIdentity",
+      "password" : {
+        "secrets" : [ {
+          "name" : "vault",
+          "principal" : "be815152-05d2-4094-84d3-f0eea9200d5f",
+          "iteration" : 1,
+          "secret" : "fe195r0T3HgRC8KjoYuPvvIsT4TeZzfKZEujtTJoxtPWQMaEDKiDXeNQenveOV4UqBTI",
+          "token" : "rvTdoRsOyPt2KW8-C6VyHc7j7hfRzYgPVhg-Ru8yEbQoOUNEdaFE4T8pIgPnSyMI4rQg6MoRBT7w6zrM-MCW5w=="
+        } ]
+      },
+      "sshIdentity" : {
+        "secrets" : [ {
+          "name" : "vault",
+          "principal" : "be815152-05d2-4094-84d3-f0eea9200d5f",
+          "iteration" : 1,
+          "secret" : "1MmMfmXrepd40YlWrEeV3o3lPMGCXhBs_wjKHZioy6JB8XJcAlxtrbcWfFvVTZbPLjj1x8p5k64slrsWRebLYuig7T-xNVthnl7BaNwOpMtrRNr2y-O_ggI5mFk_1DEP_UYmDsvRkCehP93n15aBNzcEDQrVn5HIiudgV2KlbVRaBpAKjvNECD6fgQxGLcHqdt12o9poo2vZrVKFVZkKBO0E_5DRIVTWUkY7Hva0DZ5iL2eDMKTbyE8HgTwgoIxl-EC3ZIATUM5uEMmQ72qzZOXtHirc5sOR5Shpc7M6ZGrAyd6l-IDhF0wbZ9IHYRErpThHjeQWwFkH1kaf6TnHSTc=",
+          "token" : "BN00qUcaT_bQqIFa8HEebLLtXz_aCWYw11pRqpdwH7d9xA1HQHKdhhk9wZdi7XSbo9EgBP70FuY7fJUrX8XQTg=="
+        } ]
+      },
+      "username" : "p85evl_versantweb"
+    }
+  },
+  "port" : 22,
+  "useGatewayWithProxyJump" : false
+}
